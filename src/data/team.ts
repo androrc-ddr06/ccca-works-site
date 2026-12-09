@@ -33,4 +33,11 @@ export const team: TeamMember[] = [
     photo: "/team/lee-rosenberg.png",
     website: "https://www.rosenbergcassady.com/",
   },
+  {
+    id: "derek-borghi",
+    name: "Derek Borghi",
+    title: "Board Member",
+    bio: "Derek Borghi is the Director of Labor Relations at United Contractors, where he represents over 500 employers in labor relations. An advocate of Union employers and the construction industry, he has spent the last 13 years of his career supporting Union contractors in the vertical, engineering, and environmental industries. His work experience includes PLA administration, contract interpretation, labor relations, collective bargaining, grievances, labor disputes, construction industry advocacy, and association management. He has negotiated multiple local and federal PLAs, manages over 26 CBAs, and currently serves on multiple industry Boards and Trusts. Derek is a Bay Area native from Pleasanton, CA and a graduate of UC-Berkeley. He currently resides in Walnut Creek, California.",
+    photo: "/team/derek-borghi.png",
+  },
 ];

@@ -2,6 +2,7 @@ import { FadeIn } from "@/components/animations/FadeIn";
 import { StaggerChildren, StaggerItem } from "@/components/animations/StaggerChildren";
 
 const videos: { id?: string; title: string }[] = [
+  { id: "Ql8-1rLBrHA", title: "Good Day Sacramento — Paid Internships for High School Students" },
   // TODO: add the YouTube ID once the client provides the KCRA segment link.
   { id: undefined, title: "KCRA 3 News — CCCA Trades Day (3/6/26)" },
   { id: "ae-Ts_7EFT4", title: "Industry Partner Spotlight" },
